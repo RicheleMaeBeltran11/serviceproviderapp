@@ -1,0 +1,5 @@
+Step 1 - The Database name that import to xamp mysql "serviceproviderapp".
+Step 2 - File location for PHP API C:\xampp\htdocs\serviceproviderapp 
+       - This is the api name "serviceproviderapp"
+Step 3 - File location of flutter file C:\flutter_ojt\serviceproviderapp 
+       - The name of flutter file "serviceproviderapp", 
